@@ -43,7 +43,7 @@ pkg update -y
 pkg upgrade -y
 pkg install git -y
 pkg install python -y
-git clone [https://github.com/cybershadowsquad/sms_bomb](https://github.com/cybershadowsquad/sms_bomb)
+git clone https://github.com/cybershadowsquad/sms_bomb
 cd sms_bomb
 python main.py
 ```
